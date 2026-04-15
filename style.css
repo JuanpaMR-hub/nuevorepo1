@@ -5,6 +5,9 @@
 
 body * {
     border: solid 1px black;
+    font-size: x-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
 }
 
 body{
@@ -13,13 +16,28 @@ body{
     grid-template-rows: 1fr 3fr 1fr;
 }
 
+header, footer{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    background-color: palegreen;
+}
+
 main{
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
     align-items: center;
+    background-color: palegoldenrod;
 }
 
 img{
     height: 200px;
+}
+
+footer{
+    background-color: paleturquoise;
 }
